@@ -1,0 +1,28 @@
+Evaluate and add an owner-selected additional OS
+Workstream-ID: dg-06
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/6
+
+Status: DEFERRED
+Milestone: M5 - Deliberate platform expansion
+Dependencies: dg-05
+Purpose:
+  Preserve the OS-dependent product direction without promising Linux, macOS
+  or tool parity before the Windows workflow is established.
+
+Tasks:
+  [ ] Obtain an explicit target OS and workflow brief from the owner.
+  [ ] Compare native capabilities, permissions and distribution constraints.
+  [ ] Implement only selected adapters and explicit unsupported states.
+  [ ] Qualify on the actual target OS and publish an evidence-backed support matrix.
+  [ ] Update tool-specific guidance without implying cross-platform parity.
+
+Acceptance criteria:
+  Work begins only after an explicit platform choice and Windows baseline.
+  Supported tools reflect real per-OS capabilities and prerequisites.
+  Native target qualification is distinct from simulated platform tests.
+
+Completion evidence:
+  Deferred. Windows-first is confirmed; no second OS has been selected.
+
+Completion log:
+  2026-12-02 - Explicitly deferred; no additional OS support claimed.

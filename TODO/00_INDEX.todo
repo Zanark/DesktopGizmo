@@ -1,0 +1,29 @@
+DesktopGizmo workstream index
+
+Status: IN_PROGRESS
+Milestone: Windows-first machine-interaction tool hub
+Dependencies: None
+Purpose:
+  Keep stable workstream identities, sequencing and evidence discoverable.
+  This index is navigation, not a separately mirrored delivery issue.
+
+Tasks:
+  01_PROJECT_FOUNDATION.todo       dg-01  IN_PROGRESS  M0  None
+  02_PRODUCT_DECISIONS.todo        dg-02  NOT_STARTED  M1  dg-01
+  03_ARCHITECTURE_AND_STACK.todo   dg-03  NOT_STARTED  M2  dg-02
+  04_FIRST_WINDOWS_TOOL.todo       dg-04  NOT_STARTED  M3  dg-03
+  05_QUALITY_AND_DELIVERY.todo     dg-05  NOT_STARTED  M4  dg-04
+  06_ADDITIONAL_OS_SUPPORT.todo    dg-06  DEFERRED     M5  dg-05
+  07_DEVELOPMENT_LEDGER.todo       ongoing history; excluded from issue sync
+
+Acceptance criteria:
+  Every finite workstream has eight fields, a stable dg-NN ID, an issue backlink
+  and one item on the configured Project. Dependencies are explicit, not inferred
+  from numbering. Local DONE maps to closed/completed and Project Done.
+
+Completion evidence:
+  Initial index authored. Individual workstreams own delivery evidence.
+  No application capability is claimed by creation of this planning system.
+
+Completion log:
+  2026-12-02 - Windows-first direction recorded; future OS work explicitly deferred.

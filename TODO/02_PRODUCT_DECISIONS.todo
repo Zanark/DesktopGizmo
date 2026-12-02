@@ -1,0 +1,28 @@
+Define the first Windows product slice
+Workstream-ID: dg-02
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/2
+
+Status: NOT_STARTED
+Milestone: M1 - Agreed product scope
+Dependencies: dg-01
+Purpose:
+  Convert the owner's next brief into a small useful workflow rather than
+  guessing a catalogue of tools or a framework.
+
+Tasks:
+  [ ] Capture intended user workflows and choose the first tool with the owner.
+  [ ] Define inputs, outputs, read/write effects and consent boundaries.
+  [ ] Decide Windows version/architecture floor and delivery expectations.
+  [ ] Define unavailable-tool UX and product acceptance criteria.
+  [ ] Record explicit decisions and unresolved questions with rationale if known.
+
+Acceptance criteria:
+  The first tool and its observable success/failure states are owner-selected.
+  Supported Windows targets, permission boundaries and non-goals are explicit.
+  A concise product brief distinguishes approved choices from proposals.
+
+Completion evidence:
+  Not started. Confirmed direction is only an OS-aware tool hub, Windows first.
+
+Completion log:
+  2026-12-02 - Planned; awaiting the owner's next instructions.

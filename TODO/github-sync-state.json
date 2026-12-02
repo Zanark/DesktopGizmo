@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "repository_id": "R_kgDOWEOO4Q",
+  "project_id": "PVT_kwHOAe2wCs4BuRD2",
+  "workstreams": {
+    "dg-01": {
+      "baseline": {
+        "title": "[dg-01] Establish the development and documentation foundation",
+        "managed": "c4790b4a2a1918097dc803bd3b86b9e898082376de35a28d1106eebde627023b",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "9d5d4658"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkih-dg",
+      "number": 1,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/1",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNysY4"
+    },
+    "dg-02": {
+      "baseline": {
+        "title": "[dg-02] Define the first Windows product slice",
+        "managed": "0922b05c7152df7c21e005be3430f1063dc533061133c94eeea0067053b37a7f",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "da5256fd"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkiiWEQ",
+      "number": 2,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/2",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNysvQ"
+    },
+    "dg-03": {
+      "baseline": {
+        "title": "[dg-03] Select the stack and prove the Windows host boundary",
+        "managed": "ea924e54706779502b5542b9d8af421c8cffe20475928d2334520879c8f3dced",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "da5256fd"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkiieoQ",
+      "number": 3,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/3",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNys20"
+    },
+    "dg-04": {
+      "baseline": {
+        "title": "[dg-04] Deliver one complete Windows tool",
+        "managed": "45d6b3f09de53580c7a2626b5d98d590f87447b7ec1ed2caec49f17dff50359e",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "da5256fd"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkiin_g",
+      "number": 4,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/4",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNys-s"
+    },
+    "dg-05": {
+      "baseline": {
+        "title": "[dg-05] Qualify and package the first Windows release candidate",
+        "managed": "221c4900bba7671a7352c634b14abd24efb76e0a29fcefb37e19cc2420a12aaa",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "da5256fd"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkiiwaw",
+      "number": 5,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/5",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNytFY"
+    },
+    "dg-06": {
+      "baseline": {
+        "title": "[dg-06] Evaluate and add an owner-selected additional OS",
+        "managed": "65b50a2e398f75b55e58504d4346d39809f293b3e0785a6ecd53953bde2ff3e3",
+        "lifecycle": [
+          "OPEN",
+          null
+        ],
+        "status": "da5256fd"
+      },
+      "issue_id": "I_kwDOWEOO4c8AAAABkii5Vg",
+      "number": 6,
+      "url": "https://github.com/Zanark/DesktopGizmo/issues/6",
+      "item_id": "PVTI_lAHOAe2wCs4BuRD2zhNytOQ"
+    }
+  }
+}

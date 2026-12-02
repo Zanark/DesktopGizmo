@@ -1,0 +1,30 @@
+Qualify and package the first Windows release candidate
+Workstream-ID: dg-05
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/5
+
+Status: NOT_STARTED
+Milestone: M4 - Qualified local release candidate
+Dependencies: dg-04
+Purpose:
+  Make the first workflow safely installable/reproducible on its declared
+  Windows targets without treating packaging as release approval.
+
+Tasks:
+  [ ] Establish the supported OS/architecture and dependency qualification matrix.
+  [ ] Verify keyboard/accessibility behavior and representative failure UX.
+  [ ] Bound startup, execution and cancellation resource use from real measurements.
+  [ ] Exercise save/reopen, stable-use isolation and compatible update recovery.
+  [ ] Produce the chosen package with exact source/output identity and notices.
+  [ ] Document installation, troubleshooting, limitations and release gates.
+
+Acceptance criteria:
+  Evidence names the actual tested targets, package bytes and observed results.
+  Disposable installation/launch and supported recovery are exercised.
+  Private state and credentials are excluded from the delivery allowlist.
+  Human approval, signing and public distribution remain explicit separate gates.
+
+Completion evidence:
+  Not started. There is no installer, build or supported Windows matrix yet.
+
+Completion log:
+  2026-12-02 - Planned; no publishing, signing or CI activation authorized.

@@ -1,0 +1,41 @@
+Establish the development and documentation foundation
+Workstream-ID: dg-01
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/1
+
+Status: IN_PROGRESS
+Milestone: M0 - Resumable project foundation
+Dependencies: None
+Purpose:
+  Establish the Windows-first project journey without prematurely selecting a
+  framework or implementing tools before the owner's next brief.
+
+Tasks:
+  [x] Record confirmed direction and open decisions.
+  [x] Author contributor rules, chaptered documentation and the causal ledger.
+  [x] Define numbered finite workstreams with observable acceptance criteria.
+  [x] Adopt and verify issue, Project, status and persistent backlink tracking.
+  [ ] Persist owned context; verify navigation and developer tracking behavior.
+  [ ] Commit and push the verified foundation as authorized.
+
+Acceptance criteria:
+  README, contributor guidance, book navigation and TODO index agree.
+  Every finite workstream has one issue and one private Project item.
+  A repeated synchronization is a no-op, with no pending conflicts.
+  Only this repository's intended public files are committed and pushed.
+  Private context and credentials remain excluded; no Copilot co-author trailer.
+  No application implementation, stack selection or tool activation occurs.
+
+Completion evidence:
+  Foundation authored. All 22 offline tracking tests pass. Navigation check
+  covers 14 Markdown files and 35 existing local file targets; fences balanced.
+  Private Project 17 is linked only to DesktopGizmo, with five discovered stages.
+  Pilot created issue 1 and one item; repeated pilot produced one no-op.
+  Full adoption created issues 1-6 and six items; all-six repeat produced six
+  no-ops, zero new issues/items, zero conflicts and no pending recovery intent.
+  Checked mesh discovers this designated base and exact-session persona.
+  Initial continuity episode ep_1632 saved; final publication remains pending.
+  User authorized a separate context base, a private Project, commit and push.
+  Human product/visual acceptance and runtime qualification are outside M0.
+
+Completion log:
+  2026-12-02 - Started from the starter README and clean worktree.

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "repository": "Zanark/DesktopGizmo",
+  "repository_id": "R_kgDOWEOO4Q",
+  "account": "Zanark",
+  "project": {
+    "id": "PVT_kwHOAe2wCs4BuRD2",
+    "number": 17,
+    "url": "https://github.com/users/Zanark/projects/17",
+    "public": false,
+    "status_field_id": "PVTSSF_lAHOAe2wCs4BuRD2zhsWXXA",
+    "options": {
+      "Backlog": "da5256fd",
+      "Ready": "04b0f288",
+      "In progress": "9d5d4658",
+      "In review": "16cce3ef",
+      "Done": "72cbe682"
+    },
+    "option_names": {
+      "Backlog": "Backlog",
+      "Ready": "Ready",
+      "In progress": "In progress",
+      "In review": "In review",
+      "Done": "Done"
+    }
+  },
+  "exclude": {
+    "00_INDEX.todo": "Navigation, not a finite delivery workstream",
+    "07_DEVELOPMENT_LEDGER.todo": "Perpetual causal history, not a finite delivery workstream"
+  },
+  "workstreams": {
+    "dg-01": {"file": "01_PROJECT_FOUNDATION.todo", "public_safe": true},
+    "dg-02": {"file": "02_PRODUCT_DECISIONS.todo", "public_safe": true},
+    "dg-03": {"file": "03_ARCHITECTURE_AND_STACK.todo", "public_safe": true},
+    "dg-04": {"file": "04_FIRST_WINDOWS_TOOL.todo", "public_safe": true},
+    "dg-05": {"file": "05_QUALITY_AND_DELIVERY.todo", "public_safe": true},
+    "dg-06": {"file": "06_ADDITIONAL_OS_SUPPORT.todo", "public_safe": true}
+  },
+  "reviewed_statuses": {},
+  "status_map": {
+    "NOT_STARTED": ["OPEN", null, "Backlog"],
+    "DEFERRED": ["OPEN", null, "Backlog"],
+    "READY": ["OPEN", null, "Ready"],
+    "IN_PROGRESS": ["OPEN", null, "In progress"],
+    "IN_REVIEW": ["OPEN", null, "In review"],
+    "DONE": ["CLOSED", "COMPLETED", "Done"],
+    "CANCELLED": ["CLOSED", "NOT_PLANNED", "Backlog"],
+    "SUPERSEDED": ["CLOSED", "NOT_PLANNED", "Backlog"]
+  }
+}

@@ -1,0 +1,31 @@
+Select the stack and prove the Windows host boundary
+Workstream-ID: dg-03
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/3
+
+Status: NOT_STARTED
+Milestone: M2 - Reproducible application skeleton
+Dependencies: dg-02
+Purpose:
+  Select a framework from the agreed first-tool requirements and establish a
+  narrow host boundary that can later support other operating systems.
+
+Tasks:
+  [ ] Compare viable stacks against native API access, UX, packaging and testing.
+  [ ] Record the selected stack and rejected trade-offs in a decision record.
+  [ ] Establish reproducible build/run commands and declared dependencies.
+  [ ] Implement the minimal shell, tool descriptor and capability query.
+  [ ] Define typed execution, result, error and cancellation contracts.
+  [ ] Separate test profiles/build outputs from the user's working instance.
+
+Acceptance criteria:
+  A fresh supported checkout builds and runs using documented prerequisites.
+  Capability discovery distinguishes unsupported OS, missing prerequisite and
+  permission denial without executing a state-changing operation.
+  Application build/test commands and source-linked architecture are documented.
+  Unsupported platforms fail clearly, never by assuming Windows APIs exist.
+
+Completion evidence:
+  Not started. Architecture diagrams are proposals, not implemented code.
+
+Completion log:
+  2026-12-02 - Planned behind product decisions; no framework selected.

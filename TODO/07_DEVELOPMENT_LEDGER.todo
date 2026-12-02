@@ -1,0 +1,49 @@
+DesktopGizmo development ledger
+
+Status: IN_PROGRESS
+Milestone: Continuous causal project history
+Dependencies: None
+Purpose:
+  Record what changed, why, how it works, actual evidence and the next
+  consequence. Perpetual history is excluded from delivery issue synchronization.
+
+Tasks:
+  [x] Record the initial product direction and foundation boundaries.
+  [ ] Append meaningful future milestones, including failures and supersession.
+
+Acceptance criteria:
+  Entries distinguish owner choices, proposals, implementation, technical
+  verification, native qualification, human acceptance and publication.
+  Never invent dialogue, rationale, test outcomes or approval.
+
+Completion evidence:
+  Initial entry below. This perpetual ledger is not a completable feature.
+
+Completion log:
+  2026-12-02 - Tracking adoption verified.
+    Action: Reused the existing owner-authored synchronizer and fixture suite,
+      adapting stable dg-NN identities and private-workspace guards.
+    Immediate effect: All six finite workstreams have issue backlinks and
+      issue-backed items on private DesktopGizmo Project 17.
+    Why: Local TODO evidence must remain aligned with issues and Project state.
+    Mechanism: Explicit preview/apply, managed markers, persisted baselines,
+      writer lock, atomic recovery state and actual remote readback.
+    Evidence: All 22 offline cases pass; pilot rerun is a no-op; full live repeat
+      gives six no-ops, zero creates/conflicts and six verified mappings.
+      Local navigation check resolves 35 targets across 14 Markdown documents.
+    Limits: These checks do not qualify a Windows application or render diagrams.
+      GitHub gh project discovery failed with unknown owner type; direct
+      GraphQL discovery succeeded without switching accounts or credentials.
+    Next consequence: Publish the coherent foundation, then reconcile M0 Done.
+  2026-12-02 - Foundation commissioned.
+    Action: Recorded the owner's OS-aware tool-hub brief, Windows first.
+    Immediate effect: The project now has a bounded development sequence.
+    Why: The owner requested development/documentation setup before next steps.
+    Mechanism: Stable numbered workstreams, a chaptered Markdown book, explicit
+      decisions, contributor rules and one issue/Project item per finite outcome.
+    Evidence: The starter repository contained only a two-line README; framework,
+      first tool and supported Windows versions were not specified.
+    Authority: Owner explicitly approved a private Project, dedicated context
+      base, commit and push. Copilot co-author trailers are explicitly excluded.
+    Next consequence: Finish foundation reconciliation, then await the next
+      product brief; do not begin dg-02 automatically.

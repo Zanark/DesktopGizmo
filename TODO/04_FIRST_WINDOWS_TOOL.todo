@@ -1,0 +1,31 @@
+Deliver one complete Windows tool
+Workstream-ID: dg-04
+GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/4
+
+Status: NOT_STARTED
+Milestone: M3 - First useful end-to-end workflow
+Dependencies: dg-03
+Purpose:
+  Deliver the owner-selected tool through the real application UI and Windows
+  adapter before expanding the catalogue.
+
+Tasks:
+  [ ] Implement the chosen tool's input validation and prerequisite detection.
+  [ ] Connect discovery, UI action, host execution and visible result.
+  [ ] Implement explicit failures, partial results and cancellation where relevant.
+  [ ] Add narrow consent before any approved state-changing operation.
+  [ ] Exercise the actual workflow with disposable fixtures and native checks.
+  [ ] Add user guidance, source citations and captioned real UI captures.
+
+Acceptance criteria:
+  The actual UI invokes the intended operation and presents truthful results.
+  Unsupported/missing-prerequisite states remain actionable and non-executing.
+  Tests cover meaningful success, failure and cancellation/partial-result cases.
+  No arbitrary command execution, hidden elevation or private demo capture.
+  Native qualification and owner acceptance are recorded separately.
+
+Completion evidence:
+  Not started. The first tool is intentionally not named or implemented yet.
+
+Completion log:
+  2026-12-02 - Planned; scope will follow the owner's first-tool decision.
