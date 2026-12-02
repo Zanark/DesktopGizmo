@@ -20,6 +20,24 @@ Completion evidence:
   Initial entry below. This perpetual ledger is not a completable feature.
 
 Completion log:
+  2026-12-02 - Foundation published; product work paused at the requested gate.
+    Action: Committed the reviewed 27-file public foundation and pushed main.
+    Immediate effect: The repository now carries the book, contributor contract,
+      canonical TODOs and tracking runtime rather than only the starter README.
+    Why: The owner explicitly authorized commit and push of this setup.
+    Mechanism: Per-command Zanark author/committer identity; existing credential
+      runner and per-command gh Git credential helper; no shared auth changes.
+    Evidence: 9fe8035bef635f71545480b7b5faa95e4f11a70b is the exact independently
+      read remote main SHA. No Copilot co-author trailer or private state included.
+    Correction: Staged whitespace check caught two Markdown hard-break trailing
+      spaces in ADR-0001; changed them to blank lines before the commit.
+    Next consequence: Reconcile the existing foundation issue/card to Done and
+      publish this completion record. Await the owner's next product instructions.
+    Follow-through: The same issue 1 is closed/completed and its original card is
+      Done; issues 2-6 stay open/Backlog. No issue or Project item was replaced.
+      One completion-repeat read failed with HTTP/2 REFUSED_STREAM on dg-05;
+      the error was explicit and state retained. A fresh full repeat succeeded:
+      six verified no-ops, one closed, five open, zero creates/conflicts.
   2026-12-02 - Tracking adoption verified.
     Action: Reused the existing owner-authored synchronizer and fixture suite,
       adapting stable dg-NN identities and private-workspace guards.

@@ -2,7 +2,7 @@ Establish the development and documentation foundation
 Workstream-ID: dg-01
 GitHub-Issue: https://github.com/Zanark/DesktopGizmo/issues/1
 
-Status: IN_PROGRESS
+Status: DONE
 Milestone: M0 - Resumable project foundation
 Dependencies: None
 Purpose:
@@ -14,8 +14,8 @@ Tasks:
   [x] Author contributor rules, chaptered documentation and the causal ledger.
   [x] Define numbered finite workstreams with observable acceptance criteria.
   [x] Adopt and verify issue, Project, status and persistent backlink tracking.
-  [ ] Persist owned context; verify navigation and developer tracking behavior.
-  [ ] Commit and push the verified foundation as authorized.
+  [x] Persist owned context; verify navigation and developer tracking behavior.
+  [x] Commit and push the verified foundation as authorized.
 
 Acceptance criteria:
   README, contributor guidance, book navigation and TODO index agree.
@@ -33,9 +33,18 @@ Completion evidence:
   Full adoption created issues 1-6 and six items; all-six repeat produced six
   no-ops, zero new issues/items, zero conflicts and no pending recovery intent.
   Checked mesh discovers this designated base and exact-session persona.
-  Initial continuity episode ep_1632 saved; final publication remains pending.
+  Owned private continuity persisted and checked mesh publication succeeded.
+  Foundation 9fe8035bef635f71545480b7b5faa95e4f11a70b committed and pushed
+  to main; independent GitHub ref readback matches that exact source.
+  Both author and committer verify as Zanark; no Copilot co-author trailer.
+  Staged allowlist contained 27 intended public files and no private state.
+  Final completion-state repeat: six verified no-ops, one closed/completed/Done
+  and five open/Backlog; no duplicates, conflicts or pending intent.
   User authorized a separate context base, a private Project, commit and push.
   Human product/visual acceptance and runtime qualification are outside M0.
 
 Completion log:
+  2026-12-02 - Foundation published at 9fe8035; M0 acceptance met. Closing
+    tracking records this bounded setup, not an implemented Windows application.
+    Owner's next brief remains the gate for dg-02 and later product work.
   2026-12-02 - Started from the starter README and clean worktree.

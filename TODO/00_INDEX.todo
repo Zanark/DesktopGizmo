@@ -8,7 +8,7 @@ Purpose:
   This index is navigation, not a separately mirrored delivery issue.
 
 Tasks:
-  01_PROJECT_FOUNDATION.todo       dg-01  IN_PROGRESS  M0  None
+  01_PROJECT_FOUNDATION.todo       dg-01  DONE         M0  None
   02_PRODUCT_DECISIONS.todo        dg-02  NOT_STARTED  M1  dg-01
   03_ARCHITECTURE_AND_STACK.todo   dg-03  NOT_STARTED  M2  dg-02
   04_FIRST_WINDOWS_TOOL.todo       dg-04  NOT_STARTED  M3  dg-03
@@ -23,6 +23,7 @@ Acceptance criteria:
 
 Completion evidence:
   Initial index authored. Individual workstreams own delivery evidence.
+  M0 foundation published; application work remains intentionally unstarted.
   No application capability is claimed by creation of this planning system.
 
 Completion log:

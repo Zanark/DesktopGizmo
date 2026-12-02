@@ -85,3 +85,9 @@ zero-write reruns establish this repository's actual integration. Results are
 recorded in [dg-01](../../TODO/01_PROJECT_FOUNDATION.todo) and the
 [ledger](../../TODO/07_DEVELOPMENT_LEDGER.todo). No unattended or two-way
 synchronization is claimed.
+
+Initial adoption on December 2 created six issues and six issue-backed Project
+items. Pilot and full repeats reused the same mappings without new items.
+After foundation publication at `9fe8035`, dg-01 was closed/completed and moved
+to Done; dg-02 through dg-06 remain open/Backlog. These are tracking states,
+not evidence that the planned application tools exist.

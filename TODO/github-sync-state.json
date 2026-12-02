@@ -6,12 +6,12 @@
     "dg-01": {
       "baseline": {
         "title": "[dg-01] Establish the development and documentation foundation",
-        "managed": "c4790b4a2a1918097dc803bd3b86b9e898082376de35a28d1106eebde627023b",
+        "managed": "b208f69557bb035472e3453b8e9c0469f869c2976a2a7f5aba750d4df4b223e5",
         "lifecycle": [
-          "OPEN",
-          null
+          "CLOSED",
+          "COMPLETED"
         ],
-        "status": "9d5d4658"
+        "status": "72cbe682"
       },
       "issue_id": "I_kwDOWEOO4c8AAAABkih-dg",
       "number": 1,
